@@ -1,6 +1,72 @@
-{"titulo":"Menú del día","cuando":"De lunes a viernes · mediodía","precio":"19,50 €","iva":"IVA incluido",
-"incluye":"Un primero, un segundo, pan, bebida (agua, vino de la casa y gaseosa) y postre o café.",
-"primeros":["Caparrones riojanos con sus sacramentos","Ensalada templada de queso de cabra, bacon crujiente y emulsión de frambuesa","Cardo con bechamel suave y nueces","Arroz a la cubana"],
-"segundos":["Codillo confitado a fuego lento","Dorada asada al horno","Albóndigas al estilo de la abuela","Pollo guisado en salsa de champiñones"],
-"postres":["Natillas con galleta María","Comtessa bañada en Nutella","Tarta de queso estilo La Viña","Arroz con leche","Fruta de temporada"],
-"pie":"Cocina casera con producto de temporada","alergenos":"Información sobre alérgenos: consulte con nuestro personal."}
+{
+ "titulo": "Menú del día",
+ "cuando": "De lunes a viernes · mediodía",
+ "precio": "16,50 €",
+ "medio": "12,00 €",
+ "puchero": [
+  "Caparrones con sus sacramentos",
+  "Plato de cuchara de la semana"
+ ],
+ "primeros": [
+  "Ensalada templada de rulo de cabra con bacon, cebolla crujiente y emulsión de frambuesa",
+  "Cardo con bechamel y nueces",
+  "Pasta fresca rellena de osobuco con salsa de setas",
+  "Arroz a la cubana",
+  "Menestra de verduras con chorizo",
+  "Salmorejo con huevo hilado y virutas de jamón"
+ ],
+ "segundos": [
+  [
+   "Cachopo crujiente con piquillos",
+   ""
+  ],
+  [
+   "Morros guisados a la riojana",
+   ""
+  ],
+  [
+   "Pimientos rellenos de carne con salsa de piquillos",
+   ""
+  ],
+  [
+   "Revuelto de setas y gambas",
+   ""
+  ],
+  [
+   "Pollo guisado en salsa de champiñones",
+   ""
+  ],
+  [
+   "Merluza en salsa verde",
+   ""
+  ],
+  [
+   "Bonito a la brasa con guarnición",
+   "+2,50 €"
+  ],
+  [
+   "Entrecot de lomo bajo a la brasa con pimientos del piquillo y patatas",
+   "+2,50 €"
+  ]
+ ],
+ "postres": [
+  "Natillas con galleta María",
+  "Comtessa bañada en Nutella",
+  "Tarta de queso cremosa con base de galleta",
+  "Arroz con leche",
+  "Tarta tres leches",
+  "Fruta de temporada"
+ ],
+ "incluye": "Un primero, un segundo, servicio de agua y pan, postre o café.",
+ "medio_txt": "Un plato a elegir entre los 16 del menú, agua y pan, postre o café. Se mantienen los suplementos. Platos de cuchara en cazuela individual.",
+ "parrillada": {
+  "precio": "21,50 €",
+  "nota": "Por persona · IVA incluido · Para compartir, mínimo 2 personas",
+  "cuando": "Todos los días, en horario de comidas y cenas",
+  "empezar": "Ensalada ilustrada + entrante a elegir",
+  "carnes": "Lagarto ibérico · Chorizo · Salchichón · Panceta · Morcilla",
+  "guarni": "Con pimientos de Padrón y patatas",
+  "acompanar": "Botella de crianza de Rioja Alavesa · Servicio de agua y pan",
+  "postres": "Tarta de queso cremosa con base de galleta · Arroz con leche"
+ }
+}
